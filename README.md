@@ -121,3 +121,4 @@ mvn test
 - **JUnit 5 & Mockito:** Automated unit and Spring Security integration tests
 - **Docker / Jenkins / Terraform:** Environment-variable configuration for DB URL, credentials, JWT secret, and port
 - **Prometheus & Grafana:** `spring-boot-starter-actuator` enabled (`/actuator/health`, `/actuator/info`, `/actuator/metrics`)
+# Vehicle-Service-Management
